@@ -1,23 +1,23 @@
-## [功能](./功能)
+## [功能](/KiyanYang/DotVast.HashTool.WinUI/wiki/功能)
 
-- [哈希算法](./功能/#哈希算法)
+- [哈希算法](/KiyanYang/DotVast.HashTool.WinUI/wiki/功能#哈希算法)
 
-## [隐式功能](./隐式功能)
+## [隐式功能](/KiyanYang/DotVast.HashTool.WinUI/wiki/隐式功能)
 
-- [修剪模式](./隐式功能#修剪模式)
-- [多文件模式](./隐式功能#多文件模式)
-- [文件拖放](./隐式功能#文件拖放)
-- [哈希对比](./隐式功能#哈希对比)
+- [修剪模式](/KiyanYang/DotVast.HashTool.WinUI/wiki/隐式功能#修剪模式)
+- [多文件模式](/KiyanYang/DotVast.HashTool.WinUI/wiki/隐式功能#多文件模式)
+- [文件拖放](/KiyanYang/DotVast.HashTool.WinUI/wiki/隐式功能#文件拖放)
+- [哈希对比](/KiyanYang/DotVast.HashTool.WinUI/wiki/隐式功能#哈希对比)
 
-## [设置](./设置)
+## [设置](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置)
 
-- [哈希选项](./设置#哈希选项)
-- [窗口置顶](./设置#窗口置顶)
-- [哈希字体](./设置#哈希字体)
-- [主题](./设置#主题)
-- [语言](./设置#语言)
+- [哈希选项](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#哈希选项)
+- [窗口置顶](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#窗口置顶)
+- [哈希字体](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#哈希字体)
+- [主题](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#主题)
+- [语言](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#语言)
 
 ## 隐私声明
 
-- [隐私声明](./隐私声明)
-- [Privacy Statement](./Privacy-Statement)
+- [隐私声明](/KiyanYang/DotVast.HashTool.WinUI/wiki/隐私声明)
+- [Privacy Statement](/KiyanYang/DotVast.HashTool.WinUI/wiki/Privacy-Statement)
