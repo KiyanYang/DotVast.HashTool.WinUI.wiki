@@ -1,6 +1,7 @@
 ## [功能](/KiyanYang/DotVast.HashTool.WinUI/wiki/功能)
 
 - [哈希算法](/KiyanYang/DotVast.HashTool.WinUI/wiki/功能#哈希算法)
+- [命令行调用](/KiyanYang/DotVast.HashTool.WinUI/wiki/功能#命令行调用)
 
 ## [隐式功能](/KiyanYang/DotVast.HashTool.WinUI/wiki/隐式功能)
 
