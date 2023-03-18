@@ -2,6 +2,7 @@
 
 - [哈希算法](/KiyanYang/DotVast.HashTool.WinUI/wiki/功能#哈希算法)
 - [命令行调用](/KiyanYang/DotVast.HashTool.WinUI/wiki/功能#命令行调用)
+- [导出](/KiyanYang/DotVast.HashTool.WinUI/wiki/功能#导出)
 
 ## [隐式功能](/KiyanYang/DotVast.HashTool.WinUI/wiki/隐式功能)
 
@@ -14,6 +15,7 @@
 
 - [哈希选项](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#哈希选项)
 - [窗口置顶](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#窗口置顶)
+- [上下文菜单](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#上下文菜单)
 - [哈希字体](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#哈希字体)
 - [主题](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#主题)
 - [语言](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#语言)
