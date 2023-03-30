@@ -9,7 +9,6 @@
 - [修剪模式](/KiyanYang/DotVast.HashTool.WinUI/wiki/隐式功能#修剪模式)
 - [多文件模式](/KiyanYang/DotVast.HashTool.WinUI/wiki/隐式功能#多文件模式)
 - [文件拖放](/KiyanYang/DotVast.HashTool.WinUI/wiki/隐式功能#文件拖放)
-- [哈希对比](/KiyanYang/DotVast.HashTool.WinUI/wiki/隐式功能#哈希对比)
 
 ## [设置](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置)
 
@@ -19,6 +18,11 @@
 - [哈希字体](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#哈希字体)
 - [主题](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#主题)
 - [语言](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#语言)
+
+## [常见问题](/KiyanYang/DotVast.HashTool.WinUI/wiki/常见问题)
+
+- [使用](/KiyanYang/DotVast.HashTool.WinUI/wiki/常见问题#使用)
+- [开发路线](/KiyanYang/DotVast.HashTool.WinUI/wiki/常见问题#开发路线)
 
 ## 隐私声明
 
