@@ -13,11 +13,13 @@
 ## [设置](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置)
 
 - [哈希设置](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#哈希设置)
-- [窗口置顶](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#窗口置顶)
 - [上下文菜单](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#上下文菜单)
+- [文件选项](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#文件选项)
 - [哈希字体](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#哈希字体)
+- [窗口置顶](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#窗口置顶)
 - [主题](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#主题)
 - [语言](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#语言)
+- [检查更新](/KiyanYang/DotVast.HashTool.WinUI/wiki/设置#检查更新)
 
 ## [常见问题](/KiyanYang/DotVast.HashTool.WinUI/wiki/常见问题)
 
